@@ -1,0 +1,16 @@
+[project]
+name = "verilane"
+version = "0.0.1"
+description = "Evidence-based verification for AI-agent-generated code"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+verilane = "verilane.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
